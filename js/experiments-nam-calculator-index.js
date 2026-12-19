@@ -1,5 +1,5 @@
-import createNam from './nam_wasm.js';
-import loadNam from './nam.js';
+import createNam from '../nam_wasm.js';
+import loadNam from '../nam.js';
 
 const $ = (id) => document.getElementById(id);
 const out = $('out');
